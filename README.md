@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Bryan 👋
 
-<!--
-**bryanncheung/bryanncheung** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science & Business Administration (Double Degree) @ NUS  
+Currently interning at Accenture as a Test Analyst — QA & automation
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tech Stack
+
+**Languages:** Python · Java · JavaScript (learning)  
+**Frameworks & Tools:** FastAPI · React · Supabase · Claude API  
+**Currently exploring:** Full-stack development · AI/LLM applications
+
+---
+
+## 🚀 What I'm Working On
+
+- Building a side project using FastAPI + Supabase + Claude API
+- Developing QA & automation skills at Accenture
+- Growing this GitHub from the ground up (watch this space)
+
+---
+
+## 📫 Connect
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-bryanncheung-blue?style=flat&logo=linkedin)](https://linkedin.com/in/bryanncheung)
