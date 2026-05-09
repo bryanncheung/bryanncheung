@@ -23,4 +23,4 @@ Currently interning at Accenture as a Test Analyst — QA & automation
 
 ## 📫 Connect
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-bryanncheung-blue?style=flat&logo=linkedin)](https://linkedin.com/in/bryanncheung)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-bryanncheungjj-blue?style=flat&logo=linkedin)](https://linkedin.com/in/bryanncheungjj)
